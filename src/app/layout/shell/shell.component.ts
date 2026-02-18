@@ -1,15 +1,11 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({
   standalone: true,
   selector: 'app-shell',
-  imports: [RouterOutlet],
-  template: `
-    <div class="app-shell">
-      <!-- navbar aqui -->
-      <router-outlet />
-    </div>
-  `
+  imports: [RouterOutlet, RouterLink],
+  templateUrl: './shell.html',
+  styleUrls: ['./shell.scss']
 })
 export class ShellComponent {}

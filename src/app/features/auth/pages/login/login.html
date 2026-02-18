@@ -1,1 +1,41 @@
-<p>login works!</p>
+<div class="login-page">
+  <div class="login-card">
+    <h1 class="title">Entrar</h1>
+    <p class="subtitle">Acesse sua conta</p>
+
+    <form class="form" (ngSubmit)="onSubmit()" #f="ngForm" autocomplete="on">
+        <label class="label" for="email">Email</label>
+        <input
+            id="email"
+            class="input"
+            type="email"
+            name="email"
+            placeholder="voce@exemplo.com"
+            required
+            [(ngModel)]="email"
+        />
+
+        <label class="label" for="password">Senha</label>
+        <input
+            id="password"
+            class="input"
+            type="password"
+            name="password"
+            placeholder="••••••••"
+            required
+            [(ngModel)]="password"
+        />
+
+        <button class="btn" type="submit">Entrar</button>
+    </form>
+
+    <div class="divider">
+      <span>ou</span>
+    </div>
+
+    <p class="footer">
+      Não tem conta?
+      <a class="link" routerLink="/auth/register">Criar agora</a>
+    </p>
+  </div>
+</div>

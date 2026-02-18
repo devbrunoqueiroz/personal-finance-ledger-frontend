@@ -1,1 +1,23 @@
-<p>shell works!</p>
+<div class="layout">
+  <aside class="sidebar">
+    <h2 class="logo">LifeOps</h2>
+
+    <nav>
+      <a routerLink="/app/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/app/transactions" routerLinkActive="active">Transações</a>
+      <a routerLink="/app/categories" routerLinkActive="active">Categorias</a>
+    </nav>
+
+    <button class="logout">Sair</button>
+  </aside>
+
+  <main class="content">
+    <header class="topbar">
+      <span>Bem-vindo 👋</span>
+    </header>
+
+    <section class="page">
+      <router-outlet></router-outlet>
+    </section>
+  </main>
+</div>
