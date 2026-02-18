@@ -1,1 +1,1 @@
-export type RegisterRequest = { username: string; email: string; password: string };
+export type RegisterRequest = { name: string; email: string; password: string };

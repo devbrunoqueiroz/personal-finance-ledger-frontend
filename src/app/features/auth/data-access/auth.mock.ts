@@ -27,14 +27,14 @@ export class AuthMockApi {
     const users = this.load();
 
     const exists = users.some(u =>
-      u.username.toLowerCase() === req.username.toLowerCase() ||
+      u.username.toLowerCase() === req.name.toLowerCase() ||
       u.email.toLowerCase() === req.email.toLowerCase()
     );
     if (exists) throw new Error('Usuário ou email já existe.');
 
     const user: StoredUser = {
       id: crypto.randomUUID(),
-      username: req.username,
+      username: req.name,
       email: req.email,
       password: req.password
     };

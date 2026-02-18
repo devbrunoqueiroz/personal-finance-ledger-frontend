@@ -1,1 +1,53 @@
-<p>register works!</p>
+<div class="register-page">
+  <div class="register-card">
+    <h1 class="title">Criar conta</h1>
+    <p class="subtitle">Comece a usar o LifeOps</p>
+
+    <form class="form" (ngSubmit)="onSubmit()" autocomplete="on">
+      <label class="label" for="name">Nome</label>
+      <input
+        id="name"
+        class="input"
+        type="text"
+        name="name"
+        placeholder="Seu nome"
+        required
+        [(ngModel)]="name"
+      />
+
+      <label class="label" for="email">Email</label>
+      <input
+        id="email"
+        class="input"
+        type="email"
+        name="email"
+        placeholder="voce@exemplo.com"
+        required
+        [(ngModel)]="email"
+      />
+
+      <label class="label" for="password">Senha</label>
+      <input
+        id="password"
+        class="input"
+        type="password"
+        name="password"
+        placeholder="••••••••"
+        required
+        minlength="4"
+        [(ngModel)]="password"
+      />
+
+      <button class="btn" type="submit" [disabled]="loading">
+        {{ loading ? 'Criando...' : 'Criar conta' }}
+      </button>
+
+      <p class="error" *ngIf="error">{{ error }}</p>
+
+      <p class="footer">
+        Já tem conta?
+        <a class="link" routerLink="/auth/login">Entrar</a>
+      </p>
+    </form>
+  </div>
+</div>
